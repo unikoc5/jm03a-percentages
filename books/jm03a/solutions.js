@@ -264,7 +264,7 @@ export const SOLUTIONS = [
   {
     id: "q21",
     boxes: [
-      { left: 40, w: 262, steps: [
+      { left: 72, w: 230, steps: [
           t("Passengers after the second stop"),
           t("$= 4 + 5 - 2 = 7$"),
         ] },
@@ -321,7 +321,7 @@ export const SOLUTIONS = [
   {
     id: "q26",
     boxes: [
-      { left: 40, w: 292, steps: [
+      { left: 72, w: 260, steps: [
           t("Let $n$ be the number of employees."),
           t("$n \\times 60\\% = 264$"),
           t("$n = 264 \\times \\frac{100}{60} = 440$"),
@@ -378,7 +378,7 @@ export const SOLUTIONS = [
   {
     id: "q30",
     boxes: [
-      { left: 40, w: 248, steps: [
+      { left: 72, w: 216, steps: [
           t("(a) Let $a$ be the number of male candidates."),
           t("$a \\times 30\\% = 66$, so $a = 66 \\times \\frac{100}{30} = 220$"),
           t("Let $n$ be the total number."),
@@ -499,4 +499,5 @@ for (const s of SOLUTIONS) {
   s.ctlRows = 4;
   if (spec[2] && spec[2] < 1) s.ctlScale = spec[2];
   if (!s.boxes[0].bare) s.pack = true;
+  if (s.id === "q16" || s.id === "q21" || s.id === "q23" || s.id === "q25" || s.id === "q26" || s.id === "q27" || s.id === "q28" || s.id === "q29" || s.id === "q30" || s.id === "q31" || s.id === "q32" || s.id === "q33" || s.id === "q34") s.air = true;
 }

@@ -866,6 +866,7 @@ function split(plan, els, H) {
 function fit(page, q, qa) {
   const sol = SOLUTION_BY_ID[q.id];
   qa.classList.toggle("pack", !!sol.pack);
+  qa.classList.toggle("air", !!sol.air);
   const full = META[q.id].boxes.map((items, k) => ({ box: sol.boxes[k], items }));
   const parts = partColumns(page, q, full);
   if (parts) {

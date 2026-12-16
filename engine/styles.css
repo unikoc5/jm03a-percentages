@@ -441,6 +441,11 @@ body:not([data-mode="read"]) .ln.hid.next::after { content: "▸"; }
 .ctl.printed { right: auto; }
 .qa.pack .abox { padding-top: 1px; padding-bottom: 2px; }
 .qa.pack .ln { padding-top: 0; padding-bottom: 0.1em; }
+/* A little more room once a fraction is on the line. A few pixels, not a finger. */
+body[data-book="jm03a"] .qa.air .ln { padding-top: 0.06em; padding-bottom: 0.42em; }
+body[data-book="jm03a"] .qa.air .ln:has(.mfrac) { padding-bottom: 0.62em; }
+/* Only the next step is marked. Later steps stay blank, the same as a pin. */
+body[data-book="jm03a"] .ln.hid:not(.next)::before { display: none; }
 .ctl { z-index: 4; }
 .ctl button {
   width: var(--bw, 24px);
