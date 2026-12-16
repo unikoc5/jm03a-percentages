@@ -215,10 +215,10 @@ export const SOLUTIONS = [
     boxes: [{
       bare: true,
       steps: [
-        pin(261.8, 319.4, 577.0, 366.1, "(a) Decrease $= (225 \\times 88\\%)^\\circ\\text{C}$"),
-        pin(261.8, 367.1, 577.0, 412.8, "$= 225 \\times 0.88 = \\underline{198^\\circ\\text{C}}$"),
-        pin(41.0, 349.3, 262.4, 381.0, "(b) Decrease $= 340 \\times 65\\%\\,\\text{L}$"),
-        pin(41.0, 382.0, 262.4, 412.8, "$= 340 \\times 0.65 = \\underline{221\\,\\text{L}}$"),
+        pin(240, 314, 424, 336, "(a) Decrease $= (225 \\times 88\\%)^\\circ\\text{C}$"),
+        pin(240, 338, 384, 360, "$= 225 \\times 0.88 = \\underline{198^\\circ\\text{C}}$"),
+        pin(240, 364, 410, 386, "(b) Decrease $= 340 \\times 65\\%\\,\\text{L}$"),
+        pin(240, 388, 380, 408, "$= 340 \\times 0.65 = \\underline{221\\,\\text{L}}$"),
       ],
     }],
   },
@@ -227,9 +227,9 @@ export const SOLUTIONS = [
     boxes: [{
       bare: true,
       steps: [
-        pin(263.5, 451.7, 577.0, 513.2, "(a) Percentage increase $= \\frac{4}{20} \\times 100\\% = \\underline{20\\%}$"),
-        pin(41.0, 476.0, 293.3, 497.7, "(b) $= \\frac{128 - 50}{50} \\times 100\\%$"),
-        pin(41.0, 498.7, 293.3, 519.4, "$= \\frac{78}{50} \\times 100\\% = \\underline{156\\%}$"),
+        pin(262, 436, 515, 464, "(a) Percentage increase $= \\frac{4}{20} \\times 100\\% = \\underline{20\\%}$"),
+        pin(262, 468, 393, 492, "(b) $= \\frac{128 - 50}{50} \\times 100\\%$"),
+        pin(262, 496, 402, 516, "$= \\frac{78}{50} \\times 100\\% = \\underline{156\\%}$"),
       ],
     }],
   },
@@ -238,10 +238,10 @@ export const SOLUTIONS = [
     boxes: [{
       bare: true,
       steps: [
-        pin(295.4, 527.6, 577.0, 586.4, "(a) New value $= 350 \\times (1 + 82\\%)\\,\\text{mm}$"),
-        pin(295.4, 587.4, 577.0, 645.2, "$= 350 \\times 1.82 = \\underline{637\\,\\text{mm}}$"),
-        pin(41.0, 575.8, 300.8, 610.7, "(b) New value $= 248 \\times (1 - 25\\%)\\,\\text{g}$"),
-        pin(41.0, 611.7, 300.8, 645.6, "$= 248 \\times 0.75 = \\underline{186\\,\\text{g}}$"),
+        pin(248, 536, 472, 558, "(a) New value $= 350 \\times (1 + 82\\%)\\,\\text{mm}$"),
+        pin(248, 562, 401, 584, "$= 350 \\times 1.82 = \\underline{637\\,\\text{mm}}$"),
+        pin(248, 588, 457, 610, "(b) New value $= 248 \\times (1 - 25\\%)\\,\\text{g}$"),
+        pin(248, 614, 386, 634, "$= 248 \\times 0.75 = \\underline{186\\,\\text{g}}$"),
       ],
     }],
   },
@@ -278,12 +278,12 @@ export const SOLUTIONS = [
     boxes: [{
       bare: true,
       steps: [
-        pin(244.1, 223.3, 577.0, 282.4, "(a) Next year"),
-        pin(244.1, 283.4, 577.0, 341.6, "$= \\$250\\,000 \\times (1 - 20\\%) = \\$250\\,000 \\times 0.8 = \\underline{\\$200\\,000}$"),
-        pin(41.0, 261.1, 255.1, 280.7, "(b) Let $\\$y$ be the cost last year."),
-        pin(41.0, 281.7, 255.1, 301.4, "$y(1 - 20\\%) = 250\\,000$"),
-        pin(41.0, 302.4, 255.1, 322.0, "$y = 250\\,000 \\div 80\\% = 312\\,500$"),
-        pin(41.0, 323.0, 255.1, 341.6, "The cost last year was $\\underline{\\$312\\,500}$."),
+        pin(156, 220, 242, 238, "(a) Next year"),
+        pin(156, 240, 473, 262, "$= \\$250\\,000 \\times (1 - 20\\%) = \\$250\\,000 \\times 0.8 = \\underline{\\$200\\,000}$"),
+        pin(156, 264, 331, 282, "(b) Let $\\$y$ be the cost last year."),
+        pin(156, 284, 298, 302, "$y(1 - 20\\%) = 250\\,000$"),
+        pin(156, 304, 340, 322, "$y = 250\\,000 \\div 80\\% = 312\\,500$"),
+        pin(156, 324, 341, 342, "The cost last year was $\\underline{\\$312\\,500}$."),
       ],
     }],
   },
