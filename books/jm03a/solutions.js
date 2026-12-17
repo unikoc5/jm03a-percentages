@@ -32,12 +32,13 @@ export const SOLUTIONS = [
   },
   {
     id: "q2",
-    boxes: [
-      { steps: [
-        t("(a) $70\\% \\times 90 = 63$"),
-        t("(b) $75\\% \\times 640\\,\\text{g} = 480\\,\\text{g}$"),
-      ] },
-    ],
+    boxes: [{
+      bare: true,
+      steps: [
+        pin(44, 786, 268, 806, "(a) $70\\% \\times 90 = 63$"),
+        pin(286, 786, 540, 806, "(b) $75\\% \\times 640\\,\\text{g} = 480\\,\\text{g}$"),
+      ],
+    }],
   },
   {
     id: "q3",
@@ -137,7 +138,7 @@ export const SOLUTIONS = [
   {
     id: "q11",
     boxes: [
-      { left: 40, w: 203, steps: [
+      { left: 36, w: 207, steps: [
           t("(a) Let $\\$x$ be the monthly salary."),
           t("$x(1 - 32\\%) = 17\\,000$"),
           t("$x = 17\\,000 \\div 68\\% = 25\\,000$"),
@@ -184,7 +185,7 @@ export const SOLUTIONS = [
   {
     id: "q15",
     boxes: [
-      { left: 40, w: 237, steps: [
+      { left: 36, w: 241, steps: [
           t("(a) Let $a\\,\\text{kg}$ be Cathy's weight."),
           t("$a \\times (1 + 10\\%) = 55$"),
           t("$a = 55 \\div 110\\% = 55 \\times \\frac{100}{110} = 50$"),
