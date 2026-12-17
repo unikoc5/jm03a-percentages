@@ -526,5 +526,54 @@
       }
     }
   },
-  "widgets": false
+  "guides": [
+    {
+      "q": "q15",
+      "scene": "jm03a_guides:Q15",
+      "src": "media/guide-q15.mp4",
+      "poster": "media/guide-q15.jpg",
+      "stops": [
+        1.6,
+        4.0,
+        6.4,
+        8.47
+      ]
+    },
+    {
+      "q": "q22",
+      "scene": "jm03a_guides:Q22",
+      "src": "media/guide-q22.mp4",
+      "poster": "media/guide-q22.jpg",
+      "stops": [
+        1.2,
+        3.97,
+        6.37,
+        7.37
+      ]
+    },
+    {
+      "q": "q29",
+      "scene": "jm03a_guides:Q29",
+      "src": "media/guide-q29.mp4",
+      "poster": "media/guide-q29.jpg",
+      "stops": [
+        0.8,
+        2.73,
+        4.27,
+        6.43
+      ]
+    },
+    {
+      "q": "q33",
+      "scene": "jm03a_guides:Q33",
+      "src": "media/guide-q33.mp4",
+      "poster": "media/guide-q33.jpg",
+      "stops": [
+        1.2,
+        3.6,
+        5.4,
+        6.87
+      ]
+    }
+  ]
 }
