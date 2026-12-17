@@ -52,17 +52,19 @@ export const SOLUTIONS = [
   {
     id: "q4",
     boxes: [
-      { steps: [
-        t("$x \\times 88\\% = 4.4$"),
-        t("$x = 4.4 \\div 88\\%$"),
-        t("$= 4.4 \\times \\frac{100}{88}$"),
-        t("$= \\underline{5}$"),
-        t("$1\\,\\text{m}^2 = 10\\,000\\,\\text{cm}^2$"),
-        t("$V \\times 15\\% = 0.45 \\times 10\\,000$"),
-        t("$V = 4500 \\div 15\\%$"),
-        t("$= 4500 \\times \\frac{100}{15}$"),
-        t("$= \\underline{30\\,000}$"),
-      ] },
+      { left: 59, w: 230, steps: [
+          t("(a) $x \\times 88\\% = 4.4$"),
+          t("$x = 4.4 \\div 88\\%$"),
+          t("$= 4.4 \\times \\frac{100}{88}$"),
+          t("$= \\underline{5}$"),
+        ] },
+      { left: 307, w: 240, steps: [
+          t("(b) $1\\,\\text{m}^2 = 10\\,000\\,\\text{cm}^2$"),
+          t("$V \\times 15\\% = 0.45 \\times 10\\,000$"),
+          t("$V = 4500 \\div 15\\%$"),
+          t("$= 4500 \\times \\frac{100}{15}$"),
+          t("$= \\underline{30\\,000}$"),
+        ] },
     ],
   },
   {
@@ -138,13 +140,13 @@ export const SOLUTIONS = [
   {
     id: "q11",
     boxes: [
-      { left: 32, w: 268, steps: [
+      { left: 52, w: 246, steps: [
           t("(a) Let $\\$x$ be the monthly salary."),
           t("$x(1 - 32\\%) = 17\\,000$"),
           t("$x = 17\\,000 \\div 68\\% = 25\\,000$"),
           t("The monthly salary is $\\underline{\\$25\\,000}$."),
         ] },
-      { left: 310, w: 230, steps: [
+      { left: 314, w: 230, steps: [
           t("(b) Rent $= \\$(25\\,000 - 17\\,000) = \\underline{\\$8\\,000}$"),
         ] },
     ],
@@ -185,7 +187,7 @@ export const SOLUTIONS = [
   {
     id: "q15",
     boxes: [
-      { left: 32, w: 245, steps: [
+      { left: 59, w: 217, steps: [
           t("(a) Let $a\\,\\text{kg}$ be Cathy's weight."),
           t("$a \\times (1 + 10\\%) = 55$"),
           t("$a = 55 \\div 110\\% = 55 \\times \\frac{100}{110} = 50$"),
