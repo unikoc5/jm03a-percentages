@@ -861,7 +861,9 @@ function q29(root) {
         { text: `12 → ${fmt(P1, 2)} cm   (${pTxt})`, color: pChg < 0 ? C.red : C.green, bold: true, size: 12.4 },
         { text: "(c) Area % change:", bold: true, rule: true, size: 12.2 },
         { text: `8 → ${fmt(A1, 2)} cm²   (${aTxt})`, color: aChg < 0 ? C.red : C.green, bold: true, size: 12.4 },
-        { text: `Note: ${dL}%+${dW}% = ${dL + dW}% ≠ ${aTxt}!`, sub: true },
+        { text: Math.abs((dL + dW) - aChg) < 1e-6
+          ? `Note: ${dL}%+${dW}% = ${aTxt} (one side unchanged)`
+          : `Note: ${dL}%+${dW}% = ${dL + dW}% ≠ ${aTxt}!`, sub: true },
       ],
       badge: exact
         ? { text: "✓ Perim −13⅓% | Area −17.5%", tone: "ok" }
@@ -1120,11 +1122,13 @@ function q34(root) {
     } else {
       rect(svg, 22, 226, 386, 56, { rx: 10, fill: "#ffffff", stroke: "#dfd7c8" });
       txt(svg, 215, 244, `Clock: t = ${t} s   (Press ▶ on slider to race!)`, { fill: C.ink, "font-weight": 700, "font-size": 12.5 });
-      const msg = t < tMary
-        ? `Mary leads by ${fmt((pMary - pZoe) * 100, 1)}% of a lap!`
-        : t < tZoe
-          ? `Mary FINISHED at ${tMary} s! Zoe is still running!`
-          : `Both finished — Mary won (${tMary} s < ${tZoe} s)!`;
+      const msg = t === 0
+        ? `At the start line (t = 0 s) — press ▶ to race!`
+        : t < tMary
+          ? `Mary leads by ${fmt((pMary - pZoe) * 100, 1)}% of a lap!`
+          : t < tZoe
+            ? `Mary FINISHED at ${tMary} s! Zoe is still running!`
+            : `Both finished — Mary won (${tMary} s < ${tZoe} s)!`;
       txt(svg, 215, 265, msg, { fill: C.green, "font-weight": 700, "font-size": 12.5 });
     }
 
