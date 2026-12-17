@@ -138,13 +138,13 @@ export const SOLUTIONS = [
   {
     id: "q11",
     boxes: [
-      { left: 36, w: 207, steps: [
+      { left: 32, w: 268, steps: [
           t("(a) Let $\\$x$ be the monthly salary."),
           t("$x(1 - 32\\%) = 17\\,000$"),
           t("$x = 17\\,000 \\div 68\\% = 25\\,000$"),
           t("The monthly salary is $\\underline{\\$25\\,000}$."),
         ] },
-      { left: 243, w: 335, steps: [
+      { left: 310, w: 230, steps: [
           t("(b) Rent $= \\$(25\\,000 - 17\\,000) = \\underline{\\$8\\,000}$"),
         ] },
     ],
@@ -185,13 +185,13 @@ export const SOLUTIONS = [
   {
     id: "q15",
     boxes: [
-      { left: 36, w: 241, steps: [
+      { left: 32, w: 245, steps: [
           t("(a) Let $a\\,\\text{kg}$ be Cathy's weight."),
           t("$a \\times (1 + 10\\%) = 55$"),
           t("$a = 55 \\div 110\\% = 55 \\times \\frac{100}{110} = 50$"),
           t("Cathy's weight is $\\underline{50\\,\\text{kg}}$."),
         ] },
-      { left: 285, w: 293, steps: [
+      { left: 285, w: 250, steps: [
           t("(b) Amanda $= 55 \\times (1 - 10\\%) = 55 \\times 90\\% = 49.5\\,\\text{kg}$"),
           t("Amanda's weight is the least."),
         ] },
